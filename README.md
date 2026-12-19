@@ -1,127 +1,84 @@
+# Hi, I'm Gowdham P 👋
 
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/hqU2KkjW5bE2v2Z7Q2/giphy.gif" width="100"/>
+**System Engineer · DevOps · Cloud Infrastructure · Automation · AI Engineering**
 
-  <div id="badges">
-    <a href="https://twitter.com/Gowdham_surya/">
-      <img src="https://user-images.githubusercontent.com/103630404/181740594-a5ce2f18-b241-4af0-b185-9861be749799.png" width="50px" alt="Twitter Badge"/>
-    </a>
-    &emsp;
-    <a href="https://www.linkedin.com/in/gowdhamp/">
-      <img src="https://user-images.githubusercontent.com/103630404/181175782-37f58596-db4d-4a4e-861b-95779241f8a7.png" width="50px" alt="LinkedIn Badge"/>
-    </a>
-    <!-- &emsp; -->
-    <!-- <a href="http://instagram.com/__gowdham_official_">
-      <img src="https://user-images.githubusercontent.com/103630404/181739423-40f45e04-68ac-40a0-9958-11314bdba285.png" width="50px" alt="LinkedIn Badge"/>
-    </a> -->
-  </div>
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=gowtham-surya&style=flat-square&color=green" width="150px" alt=""/>
-  
-  <h1>
-    <i>Hey there</i>
-    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-  </h1>
-</div>
+I'm a technology enthusiast and System Engineer passionate about building, automating, and maintaining reliable infrastructure and software systems.
 
-###
+I enjoy working across the entire stack: Linux servers, networking, containers and cloud infrastructure, through databases and backend development, to automation platforms and AI-powered applications.
 
-<!--Intro start-->
-- 🔭 I’m currently working on **IT Digital Transformation Projects.**
+I believe in **self-hosting, automation, open-source technologies, and building practical solutions to real-world problems.**
 
-- 🌱 I’m currently learning **Generative AI, AI Agents, MCP, Automation, etc...**
-
-- ☁️ I've keen interest in **Computer Science** and **Engineering**.
-
-- 💬 Ask me about **Networking, Development, VMs, Containers, Automation, CI/CD, Cloud**
-
-- 📫 Feel free to reach me out **gowdhamp.official@gmail.com**
-<!--Intro end-->
-
-
-<p align="center">
-	<a href="https://github.com/piyushsuthar/github-readme-quotes"> 
-    <img alt="Quote" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Any+fool+can+write+code+that+a+computer+can+understand.+Good+programmers+write+code+that+humans+can+understand&author=Martin+Fowler">
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-gowdhamp-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gowdhamp/)
+[![X](https://img.shields.io/badge/X-Gowdham__surya-000000?logo=x&logoColor=white)](https://twitter.com/Gowdham_surya/)
+[![Email](https://img.shields.io/badge/Email-gowdhamp.official%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:gowdhamp.official@gmail.com)
 
 ---
 
-### :hammer_and_wrench: Languages and Tools :
+## 🚀 Technology Stack
 
-<div>
-<img alt="alpinejs" title="alpinejs" height=50 src="https://skillicons.dev/icons?i=alpinejs"/> 
-<img alt="androidstudio" title="androidstudio" height=50 src="https://skillicons.dev/icons?i=androidstudio"/>
-<img alt="ansible" title="ansible" height=50 src="https://skillicons.dev/icons?i=ansible"/> 
-<img alt="amazonwebservices" title="amazonwebservices" height=50 src="https://skillicons.dev/icons?i=aws"/> 
-<img alt="azure" title="azure" height=50 src="https://skillicons.dev/icons?i=azure"/> 
-<img alt="bash" title="bash" height=50 src="https://skillicons.dev/icons?i=bash"/> 
-<img alt="blender" title="blender" height=50 src="https://skillicons.dev/icons?i=blender"/> 
-<img alt="bootstrap" title="bootstrap" height=50 src="https://skillicons.dev/icons?i=bootstrap"/> 
-<img alt="cloudflare" title="cloudflare" height=50 src="https://skillicons.dev/icons?i=cloudflare"/> 
-<img alt="css3" title="css3" height=50 src="https://skillicons.dev/icons?i=css"/> 
-<img alt="dart" title="dart" height=50 src="https://skillicons.dev/icons?i=dart"/> 
-<img alt="debian" title="debian" height=50 src="https://skillicons.dev/icons?i=debian"/> 
-<img alt="docker" title="docker" height=50 src="https://skillicons.dev/icons?i=docker"/> 
-<img alt="express" title="express" height=50 src="https://skillicons.dev/icons?i=express"/> 
-<img alt="fastapi" title="fastapi" height=50 src="https://skillicons.dev/icons?i=fastapi"/> 
-<img alt="figma" title="figma" height=50 src="https://skillicons.dev/icons?i=figma"/> 
-<img alt="firebase" title="firebase" height=50 src="https://skillicons.dev/icons?i=firebase"/> 
-<img alt="flask" title="flask" height=50 src="https://skillicons.dev/icons?i=flask"/> 
-<img alt="flutter" title="flutter" height=50 src="https://skillicons.dev/icons?i=flutter"/> 
-<img alt="googlecloud" title="googlecloud" height=50 src="https://skillicons.dev/icons?i=gcp"/> 
-<img alt="git" title="git" height=50 src="https://skillicons.dev/icons?i=git"/> 
-<img alt="github" title="github" height=50 src="https://skillicons.dev/icons?i=github"/> 
-<img alt="gitlab" title="gitlab" height=50 src="https://skillicons.dev/icons?i=gitlab"/> 
-<img alt="grafana" title="grafana" height=50 src="https://skillicons.dev/icons?i=grafana"/> 
-<img alt="html5" title="html5" height=50 src="https://skillicons.dev/icons?i=html"/> 
-<img alt="htmx" title="htmx" height=50 src="https://skillicons.dev/icons?i=htmx"/> 
-<img alt="java" title="java" height=50 src="https://skillicons.dev/icons?i=java"/> 
-<img alt="javascript" title="javascript" height=50 src="https://skillicons.dev/icons?i=js"/>  
-<img alt="jquery" title="jquery" height=50 src="https://skillicons.dev/icons?i=jquery"/> 
-<img alt="laravel" title="laravel" height=50 src="https://skillicons.dev/icons?i=laravel"/> 
-<img alt="linux" title="linux" height=50 src="https://skillicons.dev/icons?i=linux"/> 
-<img alt="mongodb" title="mongodb" height=50 src="https://skillicons.dev/icons?i=mongodb"/> 
-<img alt="mysql" title="mysql" height=50 src="https://skillicons.dev/icons?i=mysql"/> 
-<img alt="nextjs" title="nextjs" height=50 src="https://skillicons.dev/icons?i=nextjs"/> 
-<img alt="nginx" title="nginx" height=50 src="https://skillicons.dev/icons?i=nginx"/> 
-<img alt="nodejs" title="nodejs" height=50 src="https://skillicons.dev/icons?i=nodejs"/> 
-<img alt="php" title="php" height=50 src="https://skillicons.dev/icons?i=php"/> 
-<img alt="postgresql" title="postgresql" height=50 src="https://skillicons.dev/icons?i=postgres"/> 
-<img alt="postman" title="postman" height=50 src="https://skillicons.dev/icons?i=postman"/> 
-<img alt="prometheus" title="prometheus" height=50 src="https://skillicons.dev/icons?i=prometheus"/> 
-<img alt="python" title="python" height=50 src="https://skillicons.dev/icons?i=py"/> 
-<img alt="raspberrypi" title="raspberrypi" height=50 src="https://skillicons.dev/icons?i=raspberrypi"/> 
-<img alt="react" title="react" height=50 src="https://skillicons.dev/icons?i=react"/> 
-<img alt="redis" title="redis" height=50 src="https://skillicons.dev/icons?i=redis"/> 
-<img alt="redux" title="redux" height=50 src="https://skillicons.dev/icons?i=redux"/> 
-<img alt="sass" title="sass" height=50 src="https://skillicons.dev/icons?i=sass"/>  
-<img alt="spring" title="spring" height=50 src="https://skillicons.dev/icons?i=spring"/>  
-<img alt="sqlite" title="sqlite" height=50 src="https://skillicons.dev/icons?i=sqlite"/>  
-<img alt="selenium" title="selenium" height=50 src="https://skillicons.dev/icons?i=selenium"/> 
-<img alt="stackoverflow" title="stackoverflow" height=50 src="https://skillicons.dev/icons?i=stackoverflow"/> 
-<img alt="tailwindcss" title="tailwindcss" height=50 src="https://skillicons.dev/icons?i=tailwind"/> 
-<img alt="tensorflow" title="tensorflow" height=50 src="https://skillicons.dev/icons?i=tensorflow"/> 
-<img alt="typescript" title="typescript" height=50 src="https://skillicons.dev/icons?i=ts"/> 
-<img alt="ubuntu" title="ubuntu" height=50 src="https://skillicons.dev/icons?i=ubuntu"/> 
-<img alt="unity" title="unity" height=50 src="https://skillicons.dev/icons?i=unity"/> 
-<img alt="vite" title="vite" height=50 src="https://skillicons.dev/icons?i=vite"/> 
-<img alt="vscode" title="vscode" height=50 src="https://skillicons.dev/icons?i=vscode"/> 
-<img alt="wordpress" title="wordpress" height=50 src="https://skillicons.dev/icons?i=wordpress"/> 
-<img alt="xd" title="xd" height=50 src="https://skillicons.dev/icons?i=xd"/> 
-</div>
+| Area | Technologies |
+|---|---|
+| ☁️ **Cloud & Infrastructure** | Oracle Cloud Infrastructure (OCI), Microsoft Azure, Proxmox VE, Ubuntu Server Administration, Virtualization, Cloud Migration & Architecture |
+| 🐳 **DevOps & Containers** | Docker & Docker Compose, Traefik, Git & Gitea, CI/CD Pipelines, Infrastructure Automation, Linux Networking & Security, Cloudflare |
+| 📊 **Monitoring & Observability** | Prometheus, Grafana, Loki, Grafana Alloy, Uptime Kuma, Metrics, Logs & Alerting |
+| 🗄️ **Databases & Data Engineering** | PostgreSQL, MariaDB / MySQL, ClickHouse, Microsoft Fabric, Azure Database for PostgreSQL, Debezium, Apache Kafka, Change Data Capture (CDC), Replication & Performance Tuning, Data Pipelines & ETL |
+| 💻 **Programming & Development** | PHP / Laravel, FilamentPHP, Python, Node.js, JavaScript / TypeScript, React, Next.js, Flask, VitePress, REST APIs |
+| 🤖 **AI & Automation** | LLMs, Ollama, llama.cpp, vLLM, LiteLLM, AI Agent Integration, Workflow Automation, WhatsApp Automation, BullMQ, Playwright, Python Automation |
+| 🛠️ **Other** | Rust, Android (Kotlin), macOS App Development, ERPNext / Frappe, Paperless-ngx, Metabase, Apache & PHP Infrastructure |
 
-___
+---
 
-### :fire: My Stats :
-[![GitHub Streak](https://streak-stats.demolab.com/?user=gowdhamp&theme=dark&background=000000)](https://git.io/streak-stats)
-###
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gowdhamp&layout=compact&theme=vision-friendly-dark&langs_count=10)](https://github.com/anuraghazra/github-readme-stats)
-  
-Credit: [gowdham](https://github.com/gowdhamp) <br>
-Last Edited: 24 August 2025
+## 🔥 Areas of Interest
 
-<!---
-gowtham-surya/gowtham-surya is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- **DevOps & Platform Engineering:** automated, scalable, maintainable infrastructure.
+- **Cloud Architecture:** cost-effective cloud solutions on OCI and Azure.
+- **Self-Hosting:** deploying and managing open-source applications and services.
+- **Database Engineering:** PostgreSQL performance tuning, replication, CDC and distributed data pipelines.
+- **Observability:** centralized monitoring, logging and alerting platforms.
+- **AI Engineering:** local LLMs, AI-powered tools, and AI agents in real-world workflows.
+- **Automation:** removing repetitive manual work through software and intelligent automation.
+- **Open Source:** exploring, contributing to and building practical open-source solutions.
+
+---
+
+## 🏗️ Things I Enjoy Building
+
+- Self-hosted infrastructure and application platforms
+- Docker-based deployment architectures
+- Automated CI/CD pipelines
+- Centralized monitoring and logging systems
+- Database replication and CDC pipelines
+- AI-powered automation tools
+- Developer productivity tools
+- Practical software that solves everyday problems
+
+---
+
+## 💡 Engineering Philosophy
+
+- Automate everything that can be automated.
+- Prefer open-source and self-hosted solutions where practical.
+- Build simple, maintainable, production-ready systems.
+- Optimize infrastructure costs without compromising reliability.
+- Solve real-world problems rather than adopting technology because it is trending.
+- Keep learning, experimenting and building.
+
+---
+
+## 🌱 Currently Exploring
+
+- AI agents and LLM infrastructure
+- Local LLM deployment and optimization
+- Rust application development
+- Advanced PostgreSQL internals
+- Distributed systems and event-driven architectures
+- Cloud-native data engineering
+- Native Android development
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in exploring new technologies, discussing infrastructure architecture, collaborating on open-source projects and building useful software.
+
+**Build. Automate. Optimize. Repeat.** 🚀
